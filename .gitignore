@@ -1,0 +1,9 @@
+# Ignorar datos pesados
+data/
+*.csv
+
+# Ignorar archivos de Python y Mac
+__pycache__/
+.DS_Store
+.venv/
+env/
